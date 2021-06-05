@@ -6,7 +6,7 @@ Ubuntu 20.04.2.0 LTS example
 
 sudo apt-get update
 steps:
-
+` 
 sudo apt install build-essential
 sudo apt-get install autotools-dev
 sudo apt-get install bison
@@ -22,3 +22,4 @@ sudo ./configure
 sudo ./rebuild_all.sh or
 sudo ./mkapollo.sh all or for the ROM:
 sudo ./mkapollo.sh --jobs=8 kernel
+`
